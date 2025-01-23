@@ -20,7 +20,7 @@ Test provjerava funkcionalnost brisanja korisnika iz grupe.
 #### **Prolaz:**
 - DA
 
-### 3. Test sustava: Dodavanje Aktivnosti
+### 2. Test sustava: Dodavanje Aktivnosti
 
 #### **Opis**
 Test provjerava funkcionalnost dodavanja nove aktivnosti u kalendar.
@@ -43,7 +43,7 @@ Test provjerava funkcionalnost dodavanja nove aktivnosti u kalendar.
 #### **Prolaz:**
 - DA
 
-### Testiranje Sustava: Dodavanje Samog Sebe u Grupu
+### 2. Test sustava: Dodavanje Samog Sebe u Grupu
 
 #### **Opis**
 Test provjerava ponašanje sustava prilikom pokušaja dodavanja korisnika koji je već član grupe.
@@ -65,4 +65,26 @@ Test provjerava ponašanje sustava prilikom pokušaja dodavanja korisnika koji j
 
 #### **Prolaz:**
 - DA
+
+### 4. Test sustava: Kreiranje Nove Grupe
+
+#### **Opis**
+Test provjerava funkcionalnost kreiranja nove grupe u aplikaciji.
+
+#### **Koraci ispitivanja:**
+1. Otvoriti aplikaciju.
+2. Postaviti veličinu prozora na `1265x1420`.
+3. Kliknuti na ikonu za otvaranje opcija grupa.
+4. Odabrati opciju za kreiranje nove grupe.
+5. Unijeti naziv grupe: `"test2"`.
+6. Kliknuti na gumb za potvrdu kreiranja grupe.
+
+#### **Rezultat:**
+- Sustav uspješno kreira novu grupu pod nazivom `"test2"`.
+
+![image](https://github.com/user-attachments/assets/7bca4d55-c2ab-498b-9fcb-1fd914d6c51e)
+
+#### **Prolaz:**
+- DA
+
 
