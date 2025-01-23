@@ -1,4 +1,4 @@
-### Testiranje Sustava: Brisanje Korisnika Iz Grupe
+### 1.Test sustava : Brisanje Korisnika Iz Grupe
 
 #### **Opis**
 Test provjerava funkcionalnost brisanja korisnika iz grupe koristeći Selenium IDE za simulaciju korisničkih interakcija u pregledniku.
@@ -17,5 +17,26 @@ Test provjerava funkcionalnost brisanja korisnika iz grupe koristeći Selenium I
 
 ![image](https://github.com/user-attachments/assets/30a5716f-8c12-4df4-972b-20497235a2e4)
 
-#### **Dobiveni rezultat:**
-- Uspješno
+#### **Prolaz:**
+- DA
+
+### 2. Test sustava: Dodavanje Aktivnosti
+
+#### **Opis**
+Test provjerava funkcionalnost dodavanja nove aktivnosti u kalendar koristeći Selenium IDE za automatizaciju korisničkih akcija.
+
+#### **Koraci ispitivanja:**
+1. Otvoriti aplikaciju.
+2. Postaviti veličinu prozora na `1265x1420`.
+3. Kliknuti na ikonu za otvaranje opcija kalendara.
+4. Odabrati datum u kalendaru.
+5. Unijeti detalje aktivnosti (naziv, opis, datume).
+6. Kliknuti na gumb za dodavanje aktivnosti.
+
+#### **Rezultat:**
+- Sustav uspješno dodaje aktivnost u kalendar.
+
+![image](https://github.com/user-attachments/assets/368c3999-6576-48ca-9c5b-eb940100c8b9)
+
+#### **Prolaz:**
+- DA
