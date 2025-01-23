@@ -1,7 +1,7 @@
 ### 1. Test sustava : Brisanje Korisnika Iz Grupe
 
 #### **Opis**
-Test provjerava funkcionalnost brisanja korisnika iz grupe koristeći Selenium IDE za simulaciju korisničkih interakcija u pregledniku.
+Test provjerava funkcionalnost brisanja korisnika iz grupe.
 
 #### **Koraci ispitivanja:**
 1. Otvoriti aplikaciju.
@@ -20,10 +20,10 @@ Test provjerava funkcionalnost brisanja korisnika iz grupe koristeći Selenium I
 #### **Prolaz:**
 - DA
 
-### 2. Test sustava: Dodavanje Aktivnosti
+### 3. Test sustava: Dodavanje Aktivnosti
 
 #### **Opis**
-Test provjerava funkcionalnost dodavanja nove aktivnosti u kalendar koristeći Selenium IDE za automatizaciju korisničkih akcija.
+Test provjerava funkcionalnost dodavanja nove aktivnosti u kalendar.
 
 #### **Koraci ispitivanja:**
 1. Otvoriti aplikaciju.
