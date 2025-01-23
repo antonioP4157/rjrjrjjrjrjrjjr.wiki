@@ -43,7 +43,7 @@ Test provjerava funkcionalnost dodavanja nove aktivnosti u kalendar.
 #### **Prolaz:**
 - DA
 
-### 2. Test sustava: Dodavanje Samog Sebe u Grupu
+### 3. Test sustava: Dodavanje Samog Sebe u Grupu
 
 #### **Opis**
 Test provjerava ponašanje sustava prilikom pokušaja dodavanja korisnika koji je već član grupe.
@@ -87,4 +87,28 @@ Test provjerava funkcionalnost kreiranja nove grupe u aplikaciji.
 #### **Prolaz:**
 - DA
 
+### 5. Test sustava: Prijava i Odjava
+
+#### **Opis**
+Test provjerava funkcionalnost prijave i odjave korisnika.
+
+#### **Koraci ispitivanja:**
+1. Otvoriti stranicu za prijavu na URL `/login`.
+2. Postaviti veličinu prozora na `1265x1420`.
+3. Unijeti korisničko ime: `"markoG@gmail.com"`.
+4. Unijeti lozinku: `"123456"`.
+5. Kliknuti na polje za prijavu.
+6. Promijeniti korisničko ime na `"testuser12"`.
+7. Ponovno kliknuti na polje za prijavu.
+8. Kliknuti na gumb za prijavu.
+9. Prelaskom miša odabrati opciju odjave.
+10. Kliknuti na ikonu za odjavu.
+
+#### **Rezultat:**
+- Sustav uspješno omogućava prijavu i odjavu korisnika.
+
+![prijavaOdjava](https://github.com/user-attachments/assets/32663042-f46e-452c-9b8c-62c331860619)
+
+#### **Prolaz:**
+- DA
 
