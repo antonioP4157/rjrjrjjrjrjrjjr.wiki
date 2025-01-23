@@ -15,7 +15,8 @@ Test provjerava funkcionalnost brisanja korisnika iz grupe koristeći Selenium I
 #### **Rezultat:**
 - Sustav uspješno uklanja korisnika iz odabrane grupe.
 
-![image](https://github.com/user-attachments/assets/30a5716f-8c12-4df4-972b-20497235a2e4)
+<img src="link_do_slike" alt="Opis slike" width="800">
+
 
 #### **Prolaz:**
 - DA
