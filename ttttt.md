@@ -30,7 +30,9 @@ Test provjerava funkcionalnost dodavanja nove aktivnosti u kalendar koristeći S
 2. Postaviti veličinu prozora na `1265x1420`.
 3. Kliknuti na ikonu za otvaranje opcija kalendara.
 4. Odabrati datum u kalendaru.
-5. Unijeti detalje aktivnosti (naziv, opis, datume).
+5. Unijeti detalje aktivnosti:
+   - **Naziv aktivnosti:** `"Test"`
+   - **Opis aktivnosti:** `"Test"`
 6. Kliknuti na gumb za dodavanje aktivnosti.
 
 #### **Rezultat:**
