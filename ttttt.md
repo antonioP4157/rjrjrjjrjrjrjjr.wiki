@@ -95,14 +95,11 @@ Test provjerava funkcionalnost prijave i odjave korisnika.
 #### **Koraci ispitivanja:**
 1. Otvoriti stranicu za prijavu na URL `/login`.
 2. Postaviti veličinu prozora na `1265x1420`.
-3. Unijeti korisničko ime: `"markoG@gmail.com"`.
+3. Unijeti korisničko ime: `"testuser12"`.
 4. Unijeti lozinku: `"123456"`.
-5. Kliknuti na polje za prijavu.
-6. Promijeniti korisničko ime na `"testuser12"`.
-7. Ponovno kliknuti na polje za prijavu.
-8. Kliknuti na gumb za prijavu.
-9. Prelaskom miša odabrati opciju odjave.
-10. Kliknuti na ikonu za odjavu.
+5. Kliknuti na gumb za prijavu.
+6. Prelaskom miša odabrati opciju odjave.
+7. Kliknuti na ikonu za odjavu.
 
 #### **Rezultat:**
 - Sustav uspješno omogućava prijavu i odjavu korisnika.
