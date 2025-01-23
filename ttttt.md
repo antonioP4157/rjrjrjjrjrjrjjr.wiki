@@ -1,4 +1,4 @@
-### 1.Test sustava : Brisanje Korisnika Iz Grupe
+### 1. Test sustava : Brisanje Korisnika Iz Grupe
 
 #### **Opis**
 Test provjerava funkcionalnost brisanja korisnika iz grupe koristeći Selenium IDE za simulaciju korisničkih interakcija u pregledniku.
@@ -42,3 +42,27 @@ Test provjerava funkcionalnost dodavanja nove aktivnosti u kalendar koristeći S
 
 #### **Prolaz:**
 - DA
+
+### Testiranje Sustava: Dodavanje Samog Sebe u Grupu
+
+#### **Opis**
+Test provjerava ponašanje sustava prilikom pokušaja dodavanja korisnika koji je već član grupe.
+
+#### **Koraci ispitivanja:**
+1. Otvoriti aplikaciju.
+2. Postaviti veličinu prozora na `1265x1420`.
+3. Kliknuti na opciju za upravljanje grupama.
+4. Odabrati željenu grupu.
+5. Prelaskom miša otvoriti podizbornik za dodavanje korisnika.
+6. Kliknuti na opciju za dodavanje korisnika.
+7. Unijeti korisničko ime: `"testuser12"`.
+8. Kliknuti na gumb za potvrdu dodavanja korisnika.
+
+#### **Rezultat:**
+- Sustav prepoznaje da je korisnik već član grupe te odbija dodavanje.
+
+![image](https://github.com/user-attachments/assets/7d4a919a-1131-4721-9308-9f05c08c6a08)
+
+#### **Prolaz:**
+- DA
+
